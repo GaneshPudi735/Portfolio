@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pudi Ganesh • Portfolio</title>
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Minimal styling to closely match the reference layout while staying original -->
+  <style>
+    :root{
+      --brand:#0d6efd; /* Bootstrap primary */
+      --ink:#1f2937;   /* neutral heading */
+      --muted:#6b7280; /* neutral text */
+      --bg:#ffffff;
+      --stripe:#f8fafc;
+    }
+    html { scroll-behavior:smooth; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+    /* Navbar */
+    .navbar { box-shadow: 0 2px 12px rgba(0,0,0,.05); }
+    .navbar .nav-link{ font-weight:600; color:#334155; }
+    .navbar .nav-link.active{ color:var(--brand); }
+    /* Sections */
+    section { padding: 64px 0; }
+    section:nth-of-type(even){ background:var(--stripe); }
+    .section-title{ font-size:1.5rem; font-weight:700; margin-bottom:1rem; }
+    .lead-muted{ color:var(--muted); }
+    /* Hero */
+    .hero{ padding: 96px 0 64px; }
+    .hero h1{ font-weight:800; letter-spacing:.2px; }
+    .hero-sub{ color:var(--muted); }
+    /* Cards / lists */
+    .list-group-item{ border-radius:.5rem; margin-bottom:.75rem; border:1px solid #e5e7eb; }
+    .badge-tech{ background:#e9f2ff; color:#0b5ed7; font-weight:600; }
+    /* Footer */
+    footer{ padding: 28px 0; color:#64748b; border-top:1px solid #e5e7eb; }
+    /* Reveal animation (simple) */
+    .reveal{ opacity:0; transform: translateY(14px); transition: all .6s ease; }
+    .reveal.show{ opacity:1; transform:none; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#profile">Pudi Ganesh</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#profile">Profile</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certs">Certifications</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PROFILE / HERO -->
+  <section id="profile" class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7 order-2 order-lg-1 reveal">
+          <h1 class="display-5 mb-2">Hi, I'm <span class="text-primary">Pudi Ganesh</span></h1>
+          <p class="hero-sub mb-3">Java Full‑Stack Developer • Problem Solver • Quick Learner</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#projects" class="btn btn-primary"><i class="bi bi-briefcase me-1"></i> View Projects</a>
+            <a href="assets/Ganesh Pudi java Dev.docx" target="_blank" class="btn btn-outline-primary"><i class="bi bi-file-earmark-arrow-down me-1"></i> Download Resume</a>
+          </div>
+        </div>
+         <div class="col-lg-5 order-1 order-lg-2 text-center reveal">
+          <!-- <div class="rounded-4 border p-3 bg-white shadow-sm">
+           <img src="assets/ganesh.jpg" alt="Ganesh Pudi" class="img-fluid rounded-4" style="max-width: 240px;">
+          </div> -->
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title reveal">Education</h2>
+      <div class="row">
+        <div class="col-md-4 reveal">
+          <div class="list-group">
+            <div class="list-group-item">
+              <div class="d-flex w-100 justify-content-between">
+                <h6 class="mb-1">B.Tech (CSE)</h6>
+                <small class="text-muted">2020–2024</small>
+              </div>
+              <p class="mb-1 lead-muted">Avanthi's St. Theresa Institute • JNTU‑GV</p>
+              <small>CGPA: 7.01</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="list-group">
+            <div class="list-group-item">
+              <div class="d-flex w-100 justify-content-between">
+                <h6 class="mb-1">Intermediate</h6>
+                <small class="text-muted">2018–2020</small>
+              </div>
+              <p class="mb-1 lead-muted">Vidwan Jr College • BIE AP</p>
+              <small>CGPA: 9.19</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal">
+          <div class="list-group">
+            <div class="list-group-item">
+              <div class="d-flex w-100 justify-content-between">
+                <h6 class="mb-1">SSC</h6>
+                <small class="text-muted">2017–2018</small>
+              </div>
+              <p class="mb-1 lead-muted">Z P High School • BSE AP</p>
+              <small>CGPA: 8.8</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="row g-3">
+        <div class="col-lg-6 reveal">
+          <div class="list-group">
+            <a class="list-group-item list-group-item-action" href="#" target="_blank">
+              <div class="d-flex w-100 justify-content-between">
+                <h6 class="mb-1">Hospital Management System</h6>
+                <small class="text-muted">Java • JSP • MySQL</small>
+              </div>
+              <p class="mb-1 lead-muted">Role‑based modules, appointments, billing, and inventory.</p>
+              <div class="mt-2 d-flex gap-1 flex-wrap">
+                <span class="badge badge-tech">Java</span>
+                <span class="badge badge-tech">JSP</span>
+                <span class="badge badge-tech">Servlets</span>
+                <span class="badge badge-tech">MySQL</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal">
+          <div class="list-group">
+            <a class="list-group-item list-group-item-action" href="#" target="_blank">
+              <div class="d-flex w-100 justify-content-between">
+                <h6 class="mb-1">Quiz Master</h6>
+                <small class="text-muted">HTML • CSS • JS</small>
+              </div>
+              <p class="mb-1 lead-muted">Browser‑based quiz app with timer, scoring, and review.</p>
+              <div class="mt-2 d-flex gap-1 flex-wrap">
+                <span class="badge badge-tech">HTML</span>
+                <span class="badge badge-tech">CSS</span>
+                <span class="badge badge-tech">JavaScript</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal">
+          <div class="list-group">
+            <a class="list-group-item list-group-item-action" href="#" target="_blank">
+              <div class="d-flex w-100 justify-content-between">
+                <h6 class="mb-1">News App</h6>
+                <small class="text-muted">JS • REST API</small>
+              </div>
+              <p class="mb-1 lead-muted">Fetches and displays news from public APIs with filters.</p>
+              <div class="mt-2 d-flex gap-1 flex-wrap">
+                <span class="badge badge-tech">Html</span>
+                <span class="badge badge-tech">CSS</span>
+                <span class="badge badge-tech">JavaScript</span>
+                <span class="badge badge-tech">API</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal">
+          <div class="list-group">
+            <a class="list-group-item list-group-item-action" href="#" target="_blank">
+              <div class="d-flex w-100 justify-content-between">
+                <h6 class="mb-1">Portfolio Website</h6>
+                <small class="text-muted">Bootstrap • GitHub Pages</small>
+              </div>
+              <p class="mb-1 lead-muted">Responsive personal site with sections and animations.</p>
+              <div class="mt-2 d-flex gap-1 flex-wrap">
+                <span class="badge badge-tech">Bootstrap</span>
+                <span class="badge badge-tech">GitHub</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Skills</h2>
+      <div class="reveal">
+        <div class="d-flex flex-wrap gap-2">
+          <span class="badge text-bg-secondary">Core Java</span>
+          <span class="badge text-bg-secondary">Spring Boot</span>
+          <span class="badge text-bg-secondary">Hibernate</span>
+          <span class="badge text-bg-secondary">SQL</span>
+          <span class="badge text-bg-secondary">HTML</span>
+          <span class="badge text-bg-secondary">CSS</span>
+          <span class="badge text-bg-secondary">JavaScript</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certs">
+    <div class="container">
+      <h2 class="section-title reveal">Certifications</h2>
+      <div class="row">
+        <div class="col-lg-8 reveal">
+          <div class="list-group">
+            <div class="list-group-item">
+              <div class="d-flex w-100 justify-content-between">
+                <h6 class="mb-1">Java (Core) Certification</h6>
+                <small class="text-muted">2024-2025</small>
+              </div>
+              <small class="lead-muted">Issued by CodeGnan</small>
+            </div>
+            <div class="list-group-item">
+              <div class="d-flex w-100 justify-content-between">
+                <h6 class="mb-1">SQL for Developers</h6>
+                <small class="text-muted">2023</small>
+              </div>
+              <small class="lead-muted">Coursera</small>
+            </div>
+            <div class="list-group-item">
+              <div class="d-flex w-100 justify-content-between">
+                <h6 class="mb-1">Front End Development</h6>
+                <small class="text-muted">2023</small>
+              </div>
+              <small class="lead-muted">InternPe</small>
+            </div>
+            <div class="list-group-item">
+              <div class="d-flex w-100 justify-content-between">
+                <h6 class="mb-1">Python(basic)</h6>
+                <small class="text-muted">2024</small>
+              </div>
+              <small class="lead-muted">Great Learning</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Contact</h2>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6 reveal">
+          <div class="p-4 border rounded-3 bg-white shadow-sm">
+            <div class="d-flex align-items-center mb-2"><i class="bi bi-envelope me-2 text-primary"></i><strong>Email:</strong>&nbsp;ganesh18724@gmail.com</div>
+            <div class="d-flex align-items-center mb-2"><i class="bi bi-telephone me-2 text-primary"></i><strong>Phone:</strong>&nbsp;+91 9177537506</div>
+            <div class="d-flex align-items-center"><i class="bi bi-geo-alt me-2 text-primary"></i><strong>Location:</strong>&nbsp;Visakhapatnam, IN</div>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal">
+          <div class="d-flex gap-2">
+            <a class="btn btn-outline-dark" target="_blank" href="https://github.com/GaneshPudi735"><i class="bi bi-github me-1"></i> GitHub</a>
+            <a class="btn btn-outline-primary" target="_blank" href="https://www.linkedin.com/in/ganesh-pudi-59a734280/"><i class="bi bi-linkedin me-1"></i> LinkedIn</a>
+            <a class="btn btn-outline-secondary" target="_blank" href="assets/Ganesh Pudi java Dev.docx"><i class="bi bi-file-earmark-pdf me-1"></i> Resume</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="padding:28px 0; color:#64748b; border-top:1px solid #e5e7eb; text-align:center; margin-top:auto; font-size:0.875rem;">
+  <div class="container small">© 2025 Pudi Ganesh • Hosted on GitHub Pages</div>
+</footer>
+
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // IntersectionObserver for reveal-on-scroll & active nav highlight
+    const revealEls = document.querySelectorAll('.reveal');
+    const navLinks = document.querySelectorAll('.navbar .nav-link');
+
+    const onReveal = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('show'); onReveal.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el=> onReveal.observe(el));
+
+    const sections = document.querySelectorAll('section[id]');
+    const onActive = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){
+          const id = e.target.getAttribute('id');
+          navLinks.forEach(a=> a.classList.toggle('active', a.getAttribute('href') === `#${id}`));
+        }
+      });
+    }, { rootMargin: "-50% 0px -45% 0px", threshold: 0.01 });
+    sections.forEach(s=> onActive.observe(s));
+  </script>
+</body>
+</html>
